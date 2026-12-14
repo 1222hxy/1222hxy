@@ -1,23 +1,17 @@
 # yhk
 
-I'm a first-year Artificial Intelligence student at BNBU. I'm learning Python and NumPy alongside linear algebra and calculus.
+First-year AI undergraduate at BNBU.
 
-**Can two models fit every training example and still disagree?**
+目前在学 Python、NumPy、线性代数和微积分，也在做一些机器学习入门练习。
 
-In [a regression exercise](https://github.com/1222hxy/mlstudy#why-can-different-weights-fit-the-same-data), the inputs are `(1, 2)`, `(3, 4)` and `(5, 6)`. The second number is always one more than the first.
+## 学习记录 · Study notes
 
-Both `2.5x₁ + 2.5` and `2.5x₂` fit all three examples exactly. Try `(1, 4)` and they predict **5** and **10**. The training error alone can't tell me which prediction to trust.
+- [mlstudy](https://github.com/1222hxy/mlstudy) · 机器学习课程笔记和 NumPy 练习，包括线性回归、梯度下降和特征缩放。
+- [Leetcode](https://github.com/1222hxy/Leetcode) · 用 Python 刷题，记录解题思路和复习时的不同写法。
 
-## Study notes
+## 项目实践 · AI-assisted projects
 
-- [mlstudy](https://github.com/1222hxy/mlstudy) · Course exercises and small experiments with linear regression, gradient descent and feature scaling.
-- [Leetcode](https://github.com/1222hxy/Leetcode) · Python practice and second attempts. My [binary search notes](https://github.com/1222hxy/Leetcode/blob/main/704.py) focus on keeping the right boundary exclusive.
+以下两个项目的大部分代码由 AI 辅助生成。
 
-## AI-assisted projects
-
-I use AI coding tools for much of the implementation in these projects.
-
-- [bnbu-skills](https://github.com/1222hxy/bnbu-skills) · An unofficial, read-only tool for checking course deadlines and downloading materials from BNBU iSpace.
-- [knime-viz-toolkit](https://github.com/1222hxy/knime-viz-toolkit) · A Python toolkit for turning results from executed KNIME workflows into [Matplotlib charts](https://github.com/1222hxy/knime-viz-toolkit#visual-gallery).
-
-For questions or corrections, please open an issue in the relevant repository.
+- [bnbu-skills](https://github.com/1222hxy/bnbu-skills) · 非官方的 BNBU iSpace 只读工具，用于查看作业截止时间和下载课件。
+- [knime-viz-toolkit](https://github.com/1222hxy/knime-viz-toolkit) · 用 Python 读取 KNIME 工作流的运行结果，通过 Matplotlib 绘制图表。
